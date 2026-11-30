@@ -8,8 +8,4 @@ Developer based in Lyon 🇫🇷 · [LinkedIn](https://www.linkedin.com/in/k%C3%
 
 #### 👷 Recent pull requests
 
-- ![](./assets/pr-merged.svg) [docs: link the igor-php.dev website from the README and composer.json](https://github.com/igor-php/igor-php/pull/166) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
-- ![](./assets/pr-open.svg) [feat(laravel): require Laravel Octane, and drop the worker model without it](https://github.com/igor-php/igor-php/pull/163) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 week ago)
-- ![](./assets/pr-open.svg) [fix(auditor): audit a parent class or trait used only by non-shared services as non-shared](https://github.com/igor-php/igor-php/pull/162) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 week ago)
-- ![](./assets/pr-open.svg) [feat(corpus): add three open-source Laravel applications (solidtime, UNIT3D, laravel.io)](https://github.com/igor-php/igor-php/pull/161) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 week ago)
-- ![](./assets/pr-merged.svg) [fix(symfony): reset the HTTP cache purger between requests](https://github.com/api-platform/core/pull/8857) on [api-platform/core](https://github.com/api-platform/core) (1 week ago)
+- ![](./assets/pr-merged.svg) [docs: link the igor-php.dev website from the README and composer.json](https://github.com/igor-php/igor-php/pull/166) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (2 days ago)
