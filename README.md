@@ -8,12 +8,13 @@ Developer based in Lyon 🇫🇷 · [LinkedIn](https://www.linkedin.com/in/k%C3%
 
 #### 👷 Recent pull requests
 
-- ![](./assets/pr-merged.svg) [feat(laravel): rank reachability from middlewares, listeners and queued jobs](https://github.com/igor-php/igor-php/pull/185) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 week ago)
-- ![](./assets/pr-merged.svg) [feat(auditor): honour #[WorkerSafe] on the method a closure is passed to](https://github.com/igor-php/igor-php/pull/184) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 week ago)
-- ![](./assets/pr-merged.svg) [fix(corpus): pin laravel/octane 2.28.0 for laravelio](https://github.com/igor-php/igor-php/pull/183) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 week ago)
-- ![](./assets/pr-merged.svg) [feat(auditor): reachability from authenticators, voters, Twig and Messenger middlewares, through decorators](https://github.com/igor-php/igor-php/pull/181) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (3 weeks ago)
-- ![](./assets/pr-closed.svg) [[13.x] Allow a model to boot again after its boot method throws](https://github.com/laravel/framework/pull/62755) on [laravel/framework](https://github.com/laravel/framework) (3 weeks ago)
-- ![](./assets/pr-merged.svg) [[Form][SecurityBundle] Reset the pending passwords of PasswordHasherListener between requests](https://github.com/symfony/symfony/pull/68702) on [symfony/symfony](https://github.com/symfony/symfony) (3 weeks ago)
-- ![](./assets/pr-merged.svg) [feat(analyzer): report writes to global variables and Locale::setDefault()](https://github.com/igor-php/igor-php/pull/178) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (3 weeks ago)
-- ![](./assets/pr-merged.svg) [fix(config): warn when igor.json is ignored, and let safe_namespaces audit Laravel itself](https://github.com/igor-php/igor-php/pull/177) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (3 weeks ago)
-- ![](./assets/pr-merged.svg) [fix(analyzer): report state emptied by an end-of-request listener as a warning](https://github.com/igor-php/igor-php/pull/176) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (3 weeks ago)
+- ![](./assets/pr-open.svg) [fix(analyzer): resolve the type of a local returned by a static factory](https://github.com/igor-php/igor-php/pull/211) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
+- ![](./assets/pr-open.svg) [fix(analyzer): read the called method for a dependency call in a resettable class](https://github.com/igor-php/igor-php/pull/210) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
+- ![](./assets/pr-merged.svg) [fix(symfony): check the method named by the kernel.reset tag, not only reset()](https://github.com/igor-php/igor-php/pull/209) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
+- ![](./assets/pr-open.svg) [fix(auditor): keep a conditional class unknown when its branch is not certain](https://github.com/igor-php/igor-php/pull/208) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
+- ![](./assets/pr-merged.svg) [fix(analyzer): detect framework singleton mutations under safe_namespaces](https://github.com/igor-php/igor-php/pull/207) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
+- ![](./assets/pr-merged.svg) [feat(analyzer): add DoctrineEntityState rule for entities kept in shared services](https://github.com/igor-php/igor-php/pull/206) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
+- ![](./assets/pr-merged.svg) [feat(analyzer): expand ProcessStateMutation to clocks, output buffers, libxml, and SAPI cookies](https://github.com/igor-php/igor-php/pull/205) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
+- ![](./assets/pr-merged.svg) [feat(analyzer): add TempFileLeak rule for uncleaned temporary files in workers](https://github.com/igor-php/igor-php/pull/204) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
+- ![](./assets/pr-merged.svg) [fix(auditor): resolve trait methods in inter-procedural dependency analysis](https://github.com/igor-php/igor-php/pull/203) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
+- ![](./assets/pr-merged.svg) [feat(analyzer): exempt stateless lazy-init on local static variables](https://github.com/igor-php/igor-php/pull/202) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
