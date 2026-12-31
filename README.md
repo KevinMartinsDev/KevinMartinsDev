@@ -8,12 +8,13 @@ Developer based in Lyon 🇫🇷 · [LinkedIn](https://www.linkedin.com/in/k%C3%
 
 #### 👷 Recent pull requests
 
-- ![](./assets/pr-merged.svg) [refactor(auditor): extract a FrameworkBridge interface from SymfonyBridge](https://github.com/igor-php/igor-php/pull/213) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
-- ![](./assets/pr-merged.svg) [feat(laravel): follow facades, helpers and container calls in the reachability walk](https://github.com/igor-php/igor-php/pull/212) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
-- ![](./assets/pr-merged.svg) [fix(analyzer): resolve the type of a local returned by a static factory](https://github.com/igor-php/igor-php/pull/211) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
-- ![](./assets/pr-merged.svg) [fix(analyzer): read the called method for a dependency call in a resettable class](https://github.com/igor-php/igor-php/pull/210) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
-- ![](./assets/pr-merged.svg) [fix(symfony): check the method named by the kernel.reset tag, not only reset()](https://github.com/igor-php/igor-php/pull/209) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
-- ![](./assets/pr-merged.svg) [fix(auditor): keep a conditional class unknown when its branch is not certain](https://github.com/igor-php/igor-php/pull/208) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
-- ![](./assets/pr-merged.svg) [fix(analyzer): detect framework singleton mutations under safe_namespaces](https://github.com/igor-php/igor-php/pull/207) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
-- ![](./assets/pr-merged.svg) [feat(analyzer): add DoctrineEntityState rule for entities kept in shared services](https://github.com/igor-php/igor-php/pull/206) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
-- ![](./assets/pr-merged.svg) [feat(analyzer): expand ProcessStateMutation to clocks, output buffers, libxml, and SAPI cookies](https://github.com/igor-php/igor-php/pull/205) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
+- ![](./assets/pr-open.svg) [[Map] Do not keep the rendered UX icons between requests](https://github.com/symfony/ux/pull/4592) on [symfony/ux](https://github.com/symfony/ux) (today)
+- ![](./assets/pr-open.svg) [fix(auditor): follow a reset method to the services it resets](https://github.com/igor-php/igor-php/pull/224) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
+- ![](./assets/pr-open.svg) [fix(analyzer): accept WeakMap entries keyed by a form, a component or a Twig node](https://github.com/igor-php/igor-php/pull/223) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
+- ![](./assets/pr-open.svg) [fix(baseline): name the files of symlinked packages as the audit does](https://github.com/igor-php/igor-php/pull/222) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (today)
+- ![](./assets/pr-open.svg) [[TwigComponent] Reset the component logger between messages](https://github.com/symfony/ux/pull/4588) on [symfony/ux](https://github.com/symfony/ux) (today)
+- ![](./assets/pr-merged.svg) [[Form] Release the last invalid form after its validation](https://github.com/symfony/symfony/pull/71142) on [symfony/symfony](https://github.com/symfony/symfony) (today)
+- ![](./assets/pr-open.svg) [fix(analyzer): accept constructor helpers, bound closures and immutable dates](https://github.com/igor-php/igor-php/pull/221) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
+- ![](./assets/pr-open.svg) [fix(analyzer): follow the methods that reset() calls](https://github.com/igor-php/igor-php/pull/220) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
+- ![](./assets/pr-open.svg) [fix(analyzer): accept WeakMap entries keyed by the request](https://github.com/igor-php/igor-php/pull/219) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
+- ![](./assets/pr-open.svg) [fix(analyzer): accept error handlers and ini settings restored in finally](https://github.com/igor-php/igor-php/pull/218) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 day ago)
